@@ -37,7 +37,7 @@
   "dependencies": {
     "better-auth": "^1.7.29",
     "drizzle-orm": "^0.45.4",
-    "hono": "^4.13.18",
+    "hono": "^4.13.23",
     "zod": "^3.24.3"
   },
   "devDependencies": {
